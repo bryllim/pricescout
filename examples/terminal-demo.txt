@@ -1,0 +1,21 @@
+$ pnpm compare "macbook air m4" --sample
+
+AI PriceScout: macbook air m4
+Checked 2026-04-25T04:30:00.000Z · US/USD
+
+Best price: $899 at Best Buy (90% confidence)
+
+┌───┬────────────────────────────────┬──────────┬───────┬──────────────────┬───────┬────────────────────────────────────────────┐
+│ # │ Title                          │ Seller   │ Price │ Availability     │ Conf. │ URL                                        │
+├───┼────────────────────────────────┼──────────┼───────┼──────────────────┼───────┼────────────────────────────────────────────┤
+│ 1 │ Apple MacBook Air 13-inch      │ Best Buy │ $899  │ Likely available │ 90%   │ https://www.bestbuy.com/site/apple...      │
+│   │ Laptop with M4 chip            │          │       │                  │       │                                            │
+├───┼────────────────────────────────┼──────────┼───────┼──────────────────┼───────┼────────────────────────────────────────────┤
+│ 2 │ Apple MacBook Air M4 13-inch   │ Amazon   │ $949  │ Likely available │ 84%   │ https://www.amazon.com/dp/example...       │
+├───┼────────────────────────────────┼──────────┼───────┼──────────────────┼───────┼────────────────────────────────────────────┤
+│ 3 │ MacBook Air 13-inch with M4    │ Apple    │ $999  │ Unknown          │ 78%   │ https://www.apple.com/shop/buy-mac...      │
+│   │ chip                           │          │       │                  │       │                                            │
+└───┴────────────────────────────────┴──────────┴───────┴──────────────────┴───────┴────────────────────────────────────────────┘
+
+Warnings
+- Sample output uses placeholder URLs. Run without --sample for live public web results.

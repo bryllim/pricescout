@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="660" viewBox="0 0 1180 660" role="img" aria-label="AI PriceScout terminal output screenshot">
+  <rect width="1180" height="660" fill="#101418"/>
+  <rect x="24" y="24" width="1132" height="612" rx="8" fill="#151b20" stroke="#2c343c"/>
+  <circle cx="54" cy="52" r="7" fill="#ff5f57"/>
+  <circle cx="78" cy="52" r="7" fill="#ffbd2e"/>
+  <circle cx="102" cy="52" r="7" fill="#28c840"/>
+  <text x="42" y="96" fill="#cdd6df" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="22">$ pnpm compare "macbook air m4" --sample</text>
+  <text x="42" y="146" fill="#f4f7f9" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="24" font-weight="700">AI PriceScout: macbook air m4</text>
+  <text x="42" y="184" fill="#8c9aa6" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="18">Checked 2026-04-25T04:30:00.000Z · US/USD</text>
+  <text x="42" y="238" fill="#63d471" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="30" font-weight="700">Best price: $899</text>
+  <text x="330" y="238" fill="#f4f7f9" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="24">at Best Buy</text>
+  <text x="500" y="238" fill="#8c9aa6" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="20">(90% confidence)</text>
+  <rect x="42" y="282" width="1096" height="250" fill="#101418" stroke="#34404a"/>
+  <text x="66" y="322" fill="#ff7b72" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="18">#</text>
+  <text x="128" y="322" fill="#ff7b72" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="18">Title</text>
+  <text x="520" y="322" fill="#ff7b72" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="18">Seller</text>
+  <text x="700" y="322" fill="#ff7b72" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="18">Price</text>
+  <text x="826" y="322" fill="#ff7b72" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="18">Conf.</text>
+  <line x1="42" y1="344" x2="1138" y2="344" stroke="#34404a"/>
+  <text x="66" y="386" fill="#cdd6df" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="18">1</text>
+  <text x="128" y="386" fill="#cdd6df" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="18">Apple MacBook Air 13-inch Laptop with M4 chip</text>
+  <text x="520" y="386" fill="#cdd6df" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="18">Best Buy</text>
+  <text x="700" y="386" fill="#cdd6df" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="18">$899</text>
+  <text x="826" y="386" fill="#cdd6df" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="18">90%</text>
+  <line x1="42" y1="414" x2="1138" y2="414" stroke="#26313a"/>
+  <text x="66" y="456" fill="#cdd6df" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="18">2</text>
+  <text x="128" y="456" fill="#cdd6df" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="18">Apple MacBook Air M4 13-inch</text>
+  <text x="520" y="456" fill="#cdd6df" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="18">Amazon</text>
+  <text x="700" y="456" fill="#cdd6df" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="18">$949</text>
+  <text x="826" y="456" fill="#cdd6df" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="18">84%</text>
+  <line x1="42" y1="484" x2="1138" y2="484" stroke="#26313a"/>
+  <text x="66" y="526" fill="#cdd6df" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="18">3</text>
+  <text x="128" y="526" fill="#cdd6df" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="18">MacBook Air 13-inch with M4 chip</text>
+  <text x="520" y="526" fill="#cdd6df" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="18">Apple</text>
+  <text x="700" y="526" fill="#cdd6df" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="18">$999</text>
+  <text x="826" y="526" fill="#cdd6df" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="18">78%</text>
+  <text x="42" y="588" fill="#8c9aa6" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="18">Powered by Bright Data Discover API + Web Unlocker via MCP</text>
+</svg>

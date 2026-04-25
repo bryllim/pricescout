@@ -1,0 +1,55 @@
+{
+  "query": "macbook air m4",
+  "country": "US",
+  "currency": "USD",
+  "checkedAt": "2026-04-25T04:30:00.000Z",
+  "bestOffer": {
+    "title": "Apple MacBook Air 13-inch Laptop with M4 chip",
+    "seller": "Best Buy",
+    "price": 899,
+    "currency": "USD",
+    "availability": "Likely available",
+    "url": "https://www.bestbuy.com/site/apple-macbook-air-13-inch-laptop-m4/example",
+    "confidence": 0.9,
+    "evidence": "Apple MacBook Air 13-inch Laptop with M4 chip - In stock - Sale price $899.00",
+    "sourceTool": "scrape_as_markdown"
+  },
+  "offers": [
+    {
+      "title": "Apple MacBook Air 13-inch Laptop with M4 chip",
+      "seller": "Best Buy",
+      "price": 899,
+      "currency": "USD",
+      "availability": "Likely available",
+      "url": "https://www.bestbuy.com/site/apple-macbook-air-13-inch-laptop-m4/example",
+      "confidence": 0.9,
+      "evidence": "Apple MacBook Air 13-inch Laptop with M4 chip - In stock - Sale price $899.00",
+      "sourceTool": "scrape_as_markdown"
+    },
+    {
+      "title": "Apple MacBook Air M4 13-inch",
+      "seller": "Amazon",
+      "price": 949,
+      "currency": "USD",
+      "availability": "Likely available",
+      "url": "https://www.amazon.com/dp/example-macbook-air-m4",
+      "confidence": 0.84,
+      "evidence": "Apple MacBook Air M4 13-inch, available to ship. Price: $949.00",
+      "sourceTool": "scrape_as_markdown"
+    },
+    {
+      "title": "MacBook Air 13-inch with M4 chip",
+      "seller": "Apple",
+      "price": 999,
+      "currency": "USD",
+      "availability": "Unknown",
+      "url": "https://www.apple.com/shop/buy-mac/macbook-air/example",
+      "confidence": 0.78,
+      "evidence": "MacBook Air 13-inch with M4 chip from $999.00",
+      "sourceTool": "scrape_as_markdown"
+    }
+  ],
+  "warnings": [
+    "Sample output uses placeholder URLs. Run without --sample for live public web results."
+  ]
+}
